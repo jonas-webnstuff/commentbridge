@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CommentBridge</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>CommentBridge</h1>
+
+      <label class="check">
+        <input id="expandBeforeExtract" type="checkbox" checked />
+        Expand replies/comments before extraction (beta)
+      </label>
+
+      <div class="actions">
+        <button id="extractBtn" class="primary">Get comments</button>
+      </div>
+
+      <div class="actions">
+        <button id="copyBtn" class="secondary" disabled>Copy text</button>
+        <button id="jsonBtn" class="secondary" disabled>Export JSON</button>
+        <button id="csvBtn" class="secondary" disabled>Export CSV</button>
+      </div>
+
+      <p id="status" role="status">Ready</p>
+
+      <details class="panel">
+        <summary>Preview</summary>
+        <pre id="preview"></pre>
+      </details>
+
+      <div class="footer">
+        <button id="helpBtn" class="link-button" type="button">Help</button>
+        <span id="versionText" class="muted">v0.0.0</span>
+      </div>
+    </main>
+
+    <script type="module" src="./popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "CommentBridge",
+  "version": "0.1.0",
+  "description": "Extract comments from social posts and copy or export them for downstream use.",
+  "permissions": ["activeTab", "storage", "downloads", "scripting"],
+  "host_permissions": [
+    "https://*.facebook.com/*",
+    "https://*.fb.com/*"
+  ],
+  "action": {
+    "default_title": "CommentBridge",
+    "default_popup": "src/popup/popup.html"
+  },
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.facebook.com/*"],
+      "js": ["src/content/extract-comments.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

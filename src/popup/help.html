@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CommentBridge Help</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>CommentBridge Help</h1>
+
+      <details class="panel" open>
+        <summary>How To Use</summary>
+        <p class="help-copy">1. Open a Facebook post with visible comments.</p>
+        <p class="help-copy">2. Click Get comments.</p>
+        <p class="help-copy">3. Use Copy text, Export JSON, or Export CSV.</p>
+      </details>
+
+      <details class="panel" open>
+        <summary>Troubleshooting</summary>
+        <p class="help-copy">If extraction is low, make sure the post is fully loaded and comments are visible before running again.</p>
+        <p class="help-copy">If Facebook changes layout behavior, reload the extension and retry once before reporting an issue.</p>
+      </details>
+
+      <details class="panel" open>
+        <summary>Report Issue</summary>
+        <p class="help-copy">When reporting an issue, include the Facebook post type, the extracted count, and whether duplicates or misses were visible.</p>
+        <p class="help-copy">Also include the extension version shown in the popup footer.</p>
+      </details>
+
+      <details class="panel" open>
+        <summary>Before Release</summary>
+        <p class="help-copy">Run the regression set, verify Chrome and Edge, and package a clean zip from the extension root.</p>
+        <p class="help-copy">See RELEASE.md in the repository for the full release checklist.</p>
+      </details>
+    </main>
+  </body>
+  </html>

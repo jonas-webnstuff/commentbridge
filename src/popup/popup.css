@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f7fb;
+  color: #10283a;
+}
+
+.wrap {
+  width: 360px;
+  padding: 14px;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+label.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+select,
+input,
+textarea,
+button {
+  width: 100%;
+  margin-top: 6px;
+  border: 1px solid #d8e1eb;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 14px;
+}
+
+label.check input {
+  width: auto;
+  margin-top: 0;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.panel {
+  margin-top: 12px;
+  border: 1px solid #d8e1eb;
+  border-radius: 10px;
+  background: #ffffff;
+  padding: 8px 10px;
+}
+
+.panel summary {
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  color: #10283a;
+}
+
+.panel[open] summary {
+  margin-bottom: 8px;
+}
+
+.primary {
+  background: #238db0;
+  color: #fff;
+  border-color: #238db0;
+}
+
+.primary:disabled {
+  background: #8abac9;
+  border-color: #8abac9;
+}
+
+.secondary {
+  background: #edf3f8;
+  color: #10283a;
+  border-color: #d8e1eb;
+}
+
+.muted {
+  margin: 10px 0 0;
+  font-size: 12px;
+  color: #6a8193;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.footer .muted {
+  margin: 0;
+}
+
+.link-button {
+  width: auto;
+  margin-top: 0;
+  border: none;
+  background: transparent;
+  color: #238db0;
+  padding: 0;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.link-button:hover {
+  text-decoration: underline;
+}
+
+input[type="password"] {
+  letter-spacing: 0.3px;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 68px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 12px;
+}
+
+#status {
+  margin: 12px 0 8px;
+  font-size: 12px;
+  min-height: 16px;
+}
+
+pre {
+  margin: 8px 0 0;
+  max-height: 180px;
+  overflow: auto;
+  background: #0f1720;
+  color: #d8eef6;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 11px;
+}
+
+.help-copy {
+  margin: 8px 0 0;
+  font-size: 12px;
+  line-height: 1.45;
+  color: #28485e;
+}
